@@ -26,6 +26,6 @@ Each input produces one report containing account rows, grouped totals, warnings
 
 ## Development
 
-Use Node 24. Run `npm ci`, `npm run lint` and `npm test`. Run `npm run dev` for local testing. Version 0.1.1 keeps the original node name, credential type and period values from 0.1.0.
+Use Node 24. Run `npm ci`, `npm run lint` and `npm test`. Run `npm run dev` for local testing. Version 0.1.2 keeps the original node name, credential type and period values from 0.1.0.
 
 [Source and issues](https://github.com/ynnickw/n8n-nodes-adport/issues) · [Support](https://adport.dev/support) · [Privacy](https://adport.dev/privacy)

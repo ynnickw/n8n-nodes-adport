@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-adport",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read Adport account performance and spend by currency in n8n.",
   "license": "MIT",
   "homepage": "https://adport.dev",
